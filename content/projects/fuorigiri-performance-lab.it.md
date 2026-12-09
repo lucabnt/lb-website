@@ -13,17 +13,19 @@ cover:
     alt: "Un test incrementale in Fuorigiri: potenza, frequenza cardiaca, cadenza, VO2 e prelievi di lattato sovrapposti nello stesso grafico, con dati sintetici."
 lang: it
 locale: it_IT
-lastmod: 2026-11-23
+lastmod: 2026-12-09
 project:
     repo: lucabnt/performance-lab
     # Ultima release verificata quando la scheda è stata rivista.
-    version: 0.10.0-alpha.1
+    version: 0.11.0-alpha.1
     status: alpha
     license: "[GPL-3.0-or-later](https://github.com/lucabnt/performance-lab/blob/main/LICENSE)"
     what: "Archivio e analisi dei test di ciclismo: incrementali, lattato, VO₂, sprint, Wingate, crescita"
     audience: "Tecnici, preparatori e dirigenti di società, soprattutto giovanili"
     platforms: [Windows 10 e 11, Android 8 o successivo]
     updates:
+        - date: 2026-12-09
+          note: "Revisione per la pre-release 0.11.0-alpha.1: schemi delle zone e riferimenti dell'atleta, stato dei test aggiornato."
         - date: 2026-11-23
           note: "Prima pubblicazione della scheda, con la prima alpha pubblica (0.10.0-alpha.1)."
 ---
@@ -43,7 +45,8 @@ L'ho sviluppata pensando soprattutto a [Progetto Ciclismo - Rodengo Saiano](http
 ## Cosa fa
 
 - Tiene profili e gruppi: atleti, categorie, gruppi stagionali e misure antropometriche, con il loro storico.
-- I test incrementali si importano da FIT o CSV, o si inseriscono a mano, con lattato, VO₂ e zone di allenamento.
+- I test incrementali si importano da FIT o CSV (con intestazioni in italiano o in inglese), o si inseriscono a mano, con lattato, VO₂ e zone di allenamento.
+- Le zone di allenamento seguono gli schemi della società, con periodi e storico: cambiando schema, i test già salvati con il loro tracciato conservano le zone di allora. Per ogni atleta si tengono riferimenti datati (FTHR, frequenza massima, soglie), con metodo e stato; le stime provvisorie arrivano solo se le chiedi.
 - Sprint e Wingate da 30 e 15 secondi restano metodi separati, e si confrontano solo tra loro.
 - Per crescita e maturazione calcola la velocità di crescita e stima il picco puberale, dichiarando sempre il metodo e i suoi limiti.
 - Storici e confronti riportano media, mediana e numero di misure, e i dati mancanti non vengono nascosti.
@@ -66,7 +69,7 @@ Se preferisci partire dai sorgenti, i passaggi sono nella [guida di avvio](https
 
 ## A che punto è
 
-Lo stato attuale lo trovi nel riquadro in alto, e il [README](https://github.com/lucabnt/performance-lab#readme) dice con precisione cosa è stato provato e cosa no. Per ora l'app è stata provata su Windows con Defender attivo, su un Pixel 9 e con la condivisione WebDAV. Durante l'alpha la questione aperta più importante è la validazione esterna dei metodi scientifici. Qualunque versione usi, prima di aggiornare un archivio esistente fai un backup e controlla che si ripristini.
+Lo stato attuale lo trovi nel riquadro in alto, e il [README](https://github.com/lucabnt/performance-lab#readme) dice con precisione cosa è stato provato e cosa no. La condivisione è provata con WebDAV e con una cartella condivisa; Google Drive, Dropbox e OneDrive restano sperimentali. Su Android l'app è verificata su emulatore e non ancora su telefoni ARM64, e su Windows sono ancora in corso le prove su una macchina pulita e con Defender. Durante l'alpha la questione aperta più importante è la validazione esterna dei metodi scientifici, che finora sono provati solo su dati sintetici. Qualunque versione usi, prima di aggiornare un archivio esistente fai un backup e controlla che si ripristini, e aggiorna tutti i dispositivi della società: quelli rimasti indietro sincronizzano, ma non mostrano le novità.
 
 ## Come partecipare
 

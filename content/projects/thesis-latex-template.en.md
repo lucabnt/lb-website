@@ -5,7 +5,7 @@ date: 2026-11-23T09:00:00+01:00
 lastmod: 2026-11-23
 draft: false
 series: ["Progetti"]
-series_weight: 4
+series_weight: 5
 tags: ["software", "open-source"]
 author: "lb"
 showToc: false

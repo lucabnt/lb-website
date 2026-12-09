@@ -14,17 +14,19 @@ cover:
 lang: en
 aiTranslated: true
 originalLanguage: it
-lastmod: 2026-11-23
+lastmod: 2026-12-09
 project:
     repo: lucabnt/performance-lab
     # Latest release checked when the page was reviewed.
-    version: 0.10.0-alpha.1
+    version: 0.11.0-alpha.1
     status: alpha
     license: "[GPL-3.0-or-later](https://github.com/lucabnt/performance-lab/blob/main/LICENSE)"
     what: "Archive and analysis of cycling tests: incremental, lactate, VO₂, sprint, Wingate, growth"
     audience: "Coaches, trainers and staff at clubs, especially youth clubs"
     platforms: [Windows 10 and 11, Android 8 or later]
     updates:
+        - date: 2026-12-09
+          note: "Reviewed for the 0.11.0-alpha.1 pre-release: zone schemes and athlete references, testing status updated."
         - date: 2026-11-23
           note: "Page first published, with the first public alpha (0.10.0-alpha.1)."
 ---
@@ -44,7 +46,8 @@ I built it mainly with [Progetto Ciclismo - Rodengo Saiano](https://www.asdproge
 ## What it does
 
 - It keeps profiles and groups: athletes, categories, seasonal groups and anthropometric measurements, with their history.
-- Incremental tests are imported from FIT or CSV, or entered by hand, with lactate, VO₂ and training zones.
+- Incremental tests are imported from FIT or CSV (headers in Italian or in English), or entered by hand, with lactate, VO₂ and training zones.
+- Training zones follow the club's schemes, with dated periods and history: when you change scheme, tests already saved with their trace keep the zones they had. Each athlete has dated references (FTHR, maximum heart rate, thresholds), with method and status; provisional estimates only appear if you ask for them.
 - 30- and 15-second sprint and Wingate tests stay separate methods, and are only compared with each other.
 - For growth and maturation it calculates growth velocity and estimates peak height velocity, always stating the method and its limits.
 - History and comparisons show mean, median and number of measurements, and missing data is not hidden.
@@ -67,7 +70,7 @@ If you would rather start from source, the steps are in the [getting-started gui
 
 ## Where it stands
 
-You can find the current status in the summary at the top, and the [README](https://github.com/lucabnt/performance-lab#readme) says exactly what has and has not been tested. So far the app has been tested on Windows with Defender on, on a Pixel 9 and with WebDAV sharing. During the alpha, the biggest open question is external validation of the scientific methods. Whatever version you use, back up an existing archive before upgrading it, and check that the backup restores.
+You can find the current status in the summary at the top, and the [README](https://github.com/lucabnt/performance-lab#readme) says exactly what has and has not been tested. Sharing is tested with WebDAV and a shared folder; Google Drive, Dropbox and OneDrive remain experimental. On Android the app is verified on an emulator and not yet on ARM64 phones, and on Windows tests on a clean machine and with Defender are still under way. During the alpha, the biggest open question is external validation of the scientific methods, which so far are tested only on synthetic data. Whatever version you use, back up an existing archive before upgrading it, check that the backup restores, and update every device in the club: the ones left behind keep syncing, but do not show the new features.
 
 ## Get involved
 

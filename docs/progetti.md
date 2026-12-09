@@ -105,7 +105,8 @@ massima 1600 px.
 - **Ordine (`series_weight`):** prima le app per utenti finali, a partire da
   quelle legate agli altri percorsi del sito, poi template e strumenti per chi
   scrive o sviluppa. Pesi attuali: 1 Fuorigiri Performance Lab,
-  2 AwakeOnLANMobile, 3 thesis-latex-template, 4 carbon-marp-deck.
+  2 Agente Casa, 3 AwakeOnLANMobile, 4 carbon-marp-deck,
+  5 thesis-latex-template.
 - **Copertina:** in 16:9 (1600x900 o 1920x1080, WebP). Lo shortcode ferma la
   build se le proporzioni sono diverse. Se lo screenshot di partenza ha
   un'altra forma, va ritagliato o messo su uno sfondo neutro, non deformato.

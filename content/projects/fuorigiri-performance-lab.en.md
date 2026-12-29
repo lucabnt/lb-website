@@ -14,17 +14,19 @@ cover:
 lang: en
 aiTranslated: true
 originalLanguage: it
-lastmod: 2026-12-09
+lastmod: 2026-12-29
 project:
     repo: lucabnt/performance-lab
     # Latest release checked when the page was reviewed.
-    version: 0.11.0-alpha.1
+    version: 0.12.0-alpha.1
     status: alpha
     license: "[GPL-3.0-or-later](https://github.com/lucabnt/performance-lab/blob/main/LICENSE)"
     what: "Archive and analysis of cycling tests: incremental, lactate, VO₂, sprint, Wingate, growth"
     audience: "Coaches, trainers and staff at clubs, especially youth clubs"
     platforms: [Windows 10 and 11, Android 8 or later]
     updates:
+        - date: 2026-12-29
+          note: "Reviewed for the 0.12.0-alpha.1 pre-release: aerobic tests made of efforts, a single threshold power, upgrade notes."
         - date: 2026-12-09
           note: "Reviewed for the 0.11.0-alpha.1 pre-release: zone schemes and athlete references, testing status updated."
         - date: 2026-11-23
@@ -47,6 +49,8 @@ I built it mainly with [Progetto Ciclismo - Rodengo Saiano](https://www.asdproge
 
 - It keeps profiles and groups: athletes, categories, seasonal groups and anthropometric measurements, with their history.
 - Incremental tests are imported from FIT or CSV (headers in Italian or in English), or entered by hand, with lactate, VO₂ and training zones.
+- Aerobic tests made of efforts (20 or 30 minutes, 2 × 8, 3-5-7 and similar) are entered as averages or from a trace: the app proposes where each effort starts and you confirm. The protocol defines how threshold power and FTHR are calculated.
+- Threshold power is a single quantity, always shown with its method: values from different methods stay in separate series and are never averaged together.
 - Training zones follow the club's schemes, with dated periods and history: when you change scheme, tests already saved with their trace keep the zones they had. Each athlete has dated references (FTHR, maximum heart rate, thresholds), with method and status; provisional estimates only appear if you ask for them.
 - 30- and 15-second sprint and Wingate tests stay separate methods, and are only compared with each other.
 - For growth and maturation it calculates growth velocity and estimates peak height velocity, always stating the method and its limits.
@@ -70,7 +74,7 @@ If you would rather start from source, the steps are in the [getting-started gui
 
 ## Where it stands
 
-You can find the current status in the summary at the top, and the [README](https://github.com/lucabnt/performance-lab#readme) says exactly what has and has not been tested. Sharing is tested with WebDAV and a shared folder; Google Drive, Dropbox and OneDrive remain experimental. On Android the app is verified on an emulator and not yet on ARM64 phones, and on Windows tests on a clean machine and with Defender are still under way. During the alpha, the biggest open question is external validation of the scientific methods, which so far are tested only on synthetic data. Whatever version you use, back up an existing archive before upgrading it, check that the backup restores, and update every device in the club: the ones left behind keep syncing, but do not show the new features.
+You can find the current status in the summary at the top, and the [README](https://github.com/lucabnt/performance-lab#readme) says exactly what has and has not been tested. Sharing is tested with WebDAV and a shared folder; Google Drive, Dropbox and OneDrive remain experimental. On Android the app is verified on an emulator and not yet on ARM64 phones, and tests made of efforts have yet to be tried on Android; on Windows, tests on a clean machine and with Defender are still under way. During the alpha, the biggest open question is external validation of the scientific methods, which so far are tested only on synthetic data. Whatever version you use, back up an existing archive before upgrading it, check that the backup restores, and update every device in the club before creating protocols made of efforts: the ones left behind keep syncing, but show these tests as incremental. After upgrading, an athlete's automatic power zones may change, because they follow the latest threshold power, whatever the method; saved tests are not rewritten.
 
 ## Get involved
 
